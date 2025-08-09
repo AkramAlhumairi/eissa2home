@@ -53,7 +53,7 @@ class MyApp extends StatelessWidget {
             child: Center(
            
             child: Text(
-              "Akram Mohammed " 
+              "Akram Mohammed Alhumairi" 
               "Akram Mohmmed Mohammed Ali Aklan" ,
               style: TextStyle(fontSize: 16,color:Colors.black,),
               textAlign: TextAlign.center,
